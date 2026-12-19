@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "description": "Répertoire git pour le tp du cours git de la plateforme Elephorm",
   "main": "server.js",
-  "scripts": {
-    "watchify": "./node_modules/watchify/bin/cmd.js -r ./converter/markdown.js:markdown -o public/bundle.js",
-    "browserify": "./node_modules/browserify/bin/cmd.js -r ./converter/markdown.js:markdown > public/bundle.js",
-    "nodemon": "./node_modules/nodemon/bin/nodemon.js",
-    "dev": "npm run watchify & npm run nodemon",
-    "test": "./node_modules/mocha/bin/mocha converter/tests/markdown-test.js"
-  },
+"scripts": {
+  "watchify": "watchify -r ./converter/markdown.js:markdown -o public/bundle.js",
+  "browserify": "browserify -r ./converter/markdown.js:markdown > public/bundle.js",
+  "nodemon": "nodemon",
+  "dev": "npm run watchify & npm run nodemon",
+  "test": "mocha converter/tests/markdown-test.js"
+},
   "repository": {
     "type": "git",
     "url": "https://github.com/sabativi/Elephorm-TPs.git"
